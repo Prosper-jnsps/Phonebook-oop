@@ -1,0 +1,20 @@
+
+# Build files
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Qt Creator
+.qtcreator/
+*.user
+*.user.*
+CMakeUserPresets.json
+
+# Personal contact data
+contacts*.txt
+
+# Temporary files
+*.log
+*.tmp
